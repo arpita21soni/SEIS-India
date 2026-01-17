@@ -1,0 +1,201 @@
+Year,RA,State,Scrips_no,Scrips_value
+2016,Mumbai,Maharashtra,487,193.31
+2016,Ahmedabad,Gujarat,44,17.09
+2016,Rajkot,Gujarat,0,0.0
+2016,Pune,Maharashtra,18,25.18
+2016,Vadodara,Gujarat,2,0.26
+2016,Surat,Gujarat,1,0.21
+2016,Nagpur,Maharashtra,2,0.58
+2016,Indore,Madhya Pradesh,0,0.0
+2016,Kolkata,West Bengal,9,0.76
+2016,Guwahati,Assam,0,0.0
+2016,Chennai,Tamil Nadu,8,8.29
+2016,Bangalore,Karnataka,30,7.38
+2016,Hyderabad,Telangana,14,5.22
+2016,Cochin,Kerala,11,3.68
+2016,Vishakhapatnam,Andhra Pradesh,0,0.0
+2016,Coimbatore,Tamil Nadu,9,2.12
+2016,New Delhi,Delhi,431,219.04
+2016,Kanpur,Uttar Pradesh,3,0.22
+2016,Jaipur,Rajasthan,10,0.45
+2016,Varanasi,Uttar Pradesh,0,0.0
+2016,Jammu,Jammu & Kashmir,0,0.0
+2016,Ludhiana,Punjab,0,0.0
+2016,Panipat,Haryana,1,0.51
+2016,Srinagar,Jammu & Kashmir,0,0.0
+2016,Others,Others,261,72.89
+2017,Mumbai,Maharashtra,1559,915.75
+2017,Ahmedabad,Gujarat,85,189.05
+2017,Rajkot,Gujarat,1,0.0
+2017,Pune,Maharashtra,221,136.22
+2017,Vadodara,Gujarat,5,7.96
+2017,Surat,Gujarat,0,0.0
+2017,Nagpur,Maharashtra,5,1.39
+2017,Indore,Madhya Pradesh,1,0.17
+2017,Kolkata,West Bengal,18,10.32
+2017,Guwahati,Assam,0,0.0
+2017,Chennai,Tamil Nadu,253,209.98
+2017,Bangalore,Karnataka,142,73.0
+2017,Hyderabad,Telangana,147,76.16
+2017,Cochin,Kerala,14,9.85
+2017,Vishakhapatnam,Andhra Pradesh,18,25.04
+2017,Coimbatore,Tamil Nadu,10,3.5
+2017,New Delhi,Delhi,2006,1018.07
+2017,Kanpur,Uttar Pradesh,2,0.22
+2017,Jaipur,Rajasthan,36,7.35
+2017,Varanasi,Uttar Pradesh,0,0.0
+2017,Jammu,Jammu & Kashmir,0,0.0
+2017,Ludhiana,Punjab,2,0.11
+2017,Panipat,Haryana,14,1.95
+2017,Srinagar,Jammu & Kashmir,1,0.09
+2017,Others,Others,962,767.34
+2018,Mumbai,Maharashtra,1614,1118.43
+2018,Ahmedabad,Gujarat,265,211.44
+2018,Rajkot,Gujarat,3,2.23
+2018,Pune,Maharashtra,333,234.5
+2018,Vadodara,Gujarat,8,11.59
+2018,Surat,Gujarat,4,0.27
+2018,Nagpur,Maharashtra,7,3.16
+2018,Indore,Madhya Pradesh,1,0.18
+2018,Kolkata,West Bengal,36,62.32
+2018,Guwahati,Assam,0,0.0
+2018,Chennai,Tamil Nadu,367,217.43
+2018,Bangalore,Karnataka,298,277.98
+2018,Hyderabad,Telangana,111,73.93
+2018,Cochin,Kerala,64,56.24
+2018,Vishakhapatnam,Andhra Pradesh,24,23.75
+2018,Coimbatore,Tamil Nadu,12,7.92
+2018,New Delhi,Delhi,2762,1466.23
+2018,Kanpur,Uttar Pradesh,1,0.29
+2018,Jaipur,Rajasthan,71,51.72
+2018,Varanasi,Uttar Pradesh,0,0.0
+2018,Jammu,Jammu & Kashmir,0,0.0
+2018,Ludhiana,Punjab,7,0.71
+2018,Panipat,Haryana,15,4.04
+2018,Srinagar,Jammu & Kashmir,4,1.11
+2018,Others,Others,310,405.63
+2019,Mumbai,Maharashtra,2228,1648.13
+2019,Ahmedabad,Gujarat,218,715.66
+2019,Rajkot,Gujarat,4,0.36
+2019,Pune,Maharashtra,338,334.89
+2019,Vadodara,Gujarat,16,1.36
+2019,Surat,Gujarat,0,0.0
+2019,Nagpur,Maharashtra,8,2.47
+2019,Indore,Madhya Pradesh,2,0.11
+2019,Kolkata,West Bengal,144,215.59
+2019,Guwahati,Assam,1,0.68
+2019,Chennai,Tamil Nadu,606,372.33
+2019,Bangalore,Karnataka,404,303.14
+2019,Hyderabad,Telangana,244,563.39
+2019,Cochin,Kerala,98,27.38
+2019,Vishakhapatnam,Andhra Pradesh,58,29.08
+2019,Coimbatore,Tamil Nadu,56,23.22
+2019,New Delhi,Delhi,2644,1975.35
+2019,Kanpur,Uttar Pradesh,3,0.04
+2019,Jaipur,Rajasthan,112,24.29
+2019,Varanasi,Uttar Pradesh,2,1.04
+2019,Jammu,Jammu & Kashmir,0,0.0
+2019,Ludhiana,Punjab,45,7.88
+2019,Panipat,Haryana,11,4.08
+2019,Srinagar,Jammu & Kashmir,1,0.35
+2019,Others,Others,1037,863.35
+2020,Mumbai,Maharashtra,1630,1341.22
+2020,Ahmedabad,Gujarat,90,51.39
+2020,Rajkot,Gujarat,5,0.18
+2020,Pune,Maharashtra,706,379.65
+2020,Vadodara,Gujarat,39,20.6
+2020,Surat,Gujarat,0,0.0
+2020,Nagpur,Maharashtra,6,1.55
+2020,Indore,Madhya Pradesh,14,1.14
+2020,Kolkata,West Bengal,78,134.36
+2020,Guwahati,Assam,1,0.75
+2020,Chennai,Tamil Nadu,534,435.79
+2020,Bangalore,Karnataka,168,127.06
+2020,Hyderabad,Telangana,95,18.1
+2020,Cochin,Kerala,102,29.88
+2020,Vishakhapatnam,Andhra Pradesh,107,87.38
+2020,Coimbatore,Tamil Nadu,59,25.36
+2020,New Delhi,Delhi,1936,1216.91
+2020,Kanpur,Uttar Pradesh,3,0.54
+2020,Jaipur,Rajasthan,59,6.47
+2020,Varanasi,Uttar Pradesh,0,0.0
+2020,Jammu,Jammu & Kashmir,0,0.0
+2020,Ludhiana,Punjab,24,13.72
+2020,Panipat,Haryana,2,0.02
+2020,Srinagar,Jammu & Kashmir,2,0.2
+2020,Others,Others,438,847.7
+2021,Mumbai,Maharashtra,729,456.64
+2021,Ahmedabad,Gujarat,101,34.03
+2021,Rajkot,Gujarat,21,12.48
+2021,Pune,Maharashtra,213,66.93
+2021,Vadodara,Gujarat,28,23.86
+2021,Surat,Gujarat,16,0.49
+2021,Nagpur,Maharashtra,8,2.17
+2021,Indore,Madhya Pradesh,5,0.36
+2021,Kolkata,West Bengal,15,6.28
+2021,Guwahati,Assam,1,0.5
+2021,Chennai,Tamil Nadu,386,232.72
+2021,Bangalore,Karnataka,217,195.14
+2021,Hyderabad,Telangana,55,18.01
+2021,Cochin,Kerala,97,20.63
+2021,Vishakhapatnam,Andhra Pradesh,32,27.71
+2021,Coimbatore,Tamil Nadu,76,19.96
+2021,New Delhi,Delhi,2488,763.9
+2021,Kanpur,Uttar Pradesh,0,0.0
+2021,Jaipur,Rajasthan,85,19.78
+2021,Varanasi,Uttar Pradesh,1,0.44
+2021,Jammu,Jammu & Kashmir,0,0.0
+2021,Ludhiana,Punjab,57,38.87
+2021,Panipat,Haryana,24,1.91
+2021,Srinagar,Jammu & Kashmir,5,0.34
+2021,Others,Others,122,356.21
+2022,Mumbai,Maharashtra,746,557.96
+2022,Ahmedabad,Gujarat,19,21.56
+2022,Rajkot,Gujarat,1,0.1
+2022,Pune,Maharashtra,191,156.36
+2022,Vadodara,Gujarat,27,32.1
+2022,Surat,Gujarat,6,2.37
+2022,Nagpur,Maharashtra,0,0.0
+2022,Indore,Madhya Pradesh,14,1.25
+2022,Kolkata,West Bengal,15,9.15
+2022,Guwahati,Assam,1,0.0
+2022,Chennai,Tamil Nadu,359,175.45
+2022,Bangalore,Karnataka,932,574.3
+2022,Hyderabad,Telangana,29,15.04
+2022,Cochin,Kerala,26,11.74
+2022,Vishakhapatnam,Andhra Pradesh,4,0.57
+2022,Coimbatore,Tamil Nadu,3,0.6
+2022,New Delhi,Delhi,856,434.66
+2022,Kanpur,Uttar Pradesh,6,0.74
+2022,Jaipur,Rajasthan,21,1.9
+2022,Varanasi,Uttar Pradesh,0,0.0
+2022,Jammu,Jammu & Kashmir,0,0.0
+2022,Ludhiana,Punjab,26,2.84
+2022,Panipat,Haryana,0,0.0
+2022,Srinagar,Jammu & Kashmir,0,0.0
+2022,Others,Others,191,456.09
+2023,Mumbai,Maharashtra,344,375.33
+2023,Ahmedabad,Gujarat,10,7.04
+2023,Rajkot,Gujarat,1,0.06
+2023,Pune,Maharashtra,168,96.32
+2023,Vadodara,Gujarat,1,0.29
+2023,Surat,Gujarat,0,0.0
+2023,Nagpur,Maharashtra,0,0.0
+2023,Indore,Madhya Pradesh,6,1.31
+2023,Kolkata,West Bengal,20,20.06
+2023,Guwahati,Assam,0,0.0
+2023,Chennai,Tamil Nadu,22,16.84
+2023,Bangalore,Karnataka,822,236.78
+2023,Hyderabad,Telangana,35,12.95
+2023,Cochin,Kerala,5,1.21
+2023,Vishakhapatnam,Andhra Pradesh,13,2.42
+2023,Coimbatore,Tamil Nadu,0,0.0
+2023,New Delhi,Delhi,313,186.99
+2023,Kanpur,Uttar Pradesh,3,0.22
+2023,Jaipur,Rajasthan,7,0.61
+2023,Varanasi,Uttar Pradesh,0,0.0
+2023,Jammu,Jammu & Kashmir,0,0.0
+2023,Ludhiana,Punjab,1,0.1
+2023,Panipat,Haryana,0,0.0
+2023,Srinagar,Jammu & Kashmir,0,0.0
+2023,Others,Others,366,164.32
